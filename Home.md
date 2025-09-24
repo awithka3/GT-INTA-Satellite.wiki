@@ -1,4 +1,4 @@
-# Technical Appendices
+# GT INTA Satellite Data - Technical Appendices
 - [Satellite Data](Satellite-Data)
    - [Step-by-Step Process](Satellite-Data-Appendix#step-by-step-process)
    - [Raster Results](Satellite-Data-Appendix#raster-results)
