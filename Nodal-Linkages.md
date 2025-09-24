@@ -169,7 +169,7 @@ calculated within the region.
 The transit category includes bus routes, rail routes, and subway routes, all of which may be
 indicators of a nodally linked megaregion.
 
-### Data
+## Data
 A complete transit route data set was found from
 https://geodata.bts.gov/datasets/usdot::national-transit-map-routes/explore. This is filterable by:
 - 0 = Tram, Streetcar, Light rail
@@ -180,7 +180,7 @@ https://geodata.bts.gov/datasets/usdot::national-transit-map-routes/explore. Thi
 - 5 = Cable car
 - 6 = Gondola, Suspended cable car
 
-### Filters Used
+## Filters Used
 QGIS: "route_type" = 3
 
 Meaning: Bus routes
